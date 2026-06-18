@@ -1,0 +1,16 @@
+# Docs required for BR:
+
+Bank Statement *
+General Ledger *
+Merchant Statement * If available
+PMS / IMS * If available
+Loan Statement * If available
+Payment Advise * If available
+Cheque Register
+Cash Log
+
+# Database and Tables Need for Availability:
+
+# What are the document formats we followed:
+
+# S3 Bucket Verifications:
